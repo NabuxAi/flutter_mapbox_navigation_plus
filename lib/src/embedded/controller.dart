@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
+import 'package:flutter_mapbox_navigation_plus/src/platform_io.dart';
 
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';

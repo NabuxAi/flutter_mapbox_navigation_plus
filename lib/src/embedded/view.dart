@@ -1,4 +1,4 @@
-import 'dart:io';
+import 'package:flutter_mapbox_navigation_plus/src/platform_io.dart';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
